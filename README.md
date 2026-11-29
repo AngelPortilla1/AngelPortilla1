@@ -98,7 +98,7 @@ angel = {
       </h3>
       <div align="center">
         <a href="https://github.com/AngelPortilla1/Dags---Airflow" target="_blank">
-          <img src="https://github.com/AngelPortilla1/Dags---Airflow/raw/master/docs/crypto-pipeline.svg" alt="Flujo del pipeline de Airflow" width="320" />
+          <img src="https://github.com/AngelPortilla1/Dags---Airflow/blob/master/docs/arquitectura_excalidraw.jpg" alt="Flujo del pipeline de Airflow" width="320" />
         </a>
         <p align="justify">
         Pipeline orquestado con <strong>Apache Airflow</strong> que consulta las 20 principales criptomonedas desde la API de CoinGecko, las procesa con pandas y genera métricas y un dashboard consolidado. El DAG corre diariamente.
