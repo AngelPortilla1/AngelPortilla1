@@ -138,38 +138,38 @@ angel = {
 
 ## 🔬 Experiencia en Investigación
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3 align="center">
-         Proyecto de Investigación: AlfabetIaRural
-      </h3>
-      <div align="center">
+<div align="center">
 
-<a href="https://github.com/AngelPortilla1/Arquitectura-Multiagentes-Mediante-Etnografia-digital" target="_blank">
-  <img
-    src="https://github.com/AngelPortilla1/Arquitectura-Multiagentes-Mediante-Etnografia-digital/blob/main/docs/arquitectura_agentes_excalidraw.jpg"
-    alt="Vista previa AlfabetIaRural"
-    width="500"
-  />
-</a>
+  <h3>Proyecto de Investigación: AlfabetIaRural</h3>
 
-<br><br>
+  <a href="https://github.com/AngelPortilla1/Arquitectura-Multiagentes-Mediante-Etnografia-digital" target="_blank">
+    <img
+      src="https://github.com/AngelPortilla1/Arquitectura-Multiagentes-Mediante-Etnografia-digital/blob/main/docs/arquitectura_agentes_excalidraw.jpg"
+      alt="Vista previa AlfabetIaRural"
+      width="85%"
+    />
+  </a>
 
-<p>
-✅ <strong>Investigador Universitario</strong> — Grupo de Investigación CICOM
-</p>
+  <br><br>
 
-<p align="justify">
-Participé como investigador en el grupo de investigación
-<strong>CICOM (Grupo de Ciencias Computacionales)</strong>
-de la Universidad de Pamplona, contribuyendo al desarrollo del proyecto
-<strong>AlfabetIaRural</strong>, una iniciativa orientada a fortalecer
-la alfabetización en inteligencia artificial en comunidades del
-nororiente colombiano.
-</p>
+  <strong>✅ Investigador Universitario</strong>
+
+  <br>
+
+  <sub>Grupo de Investigación CICOM</sub>
 
 </div>
+
+<br>
+
+<p align="justify">
+  Participé como investigador en el grupo de investigación
+  <strong>CICOM (Grupo de Ciencias Computacionales)</strong>
+  de la Universidad de Pamplona, contribuyendo al desarrollo del proyecto
+  <strong>AlfabetIaRural</strong>, una iniciativa orientada a fortalecer
+  la alfabetización en inteligencia artificial en comunidades del
+  nororiente colombiano.
+</p>
 
 ### 🔹 Principales contribuciones
 
